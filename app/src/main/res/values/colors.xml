@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="accent">#2962FF</color>
+
+    <!-- Backgrounds -->
+    <color name="white">#FFFFFF</color>
+    <color name="card_bg">#F5F5F5</color>
+    <color name="search_bg">#F0F2F5</color>
+
+    <!-- Card backgrounds -->
+    <color name="card_blue_bg">#E3F2FD</color>
+    <color name="card_red_bg">#FFEBEE</color>
+    <color name="card_green_bg">#E8F5E9</color>
+    <color name="card_orange_bg">#FFF3E0</color>
+    <color name="card_purple_bg">#F3E5F5</color>
+    <color name="card_teal_bg">#E0F2F1</color>
+
+    <!-- Icon circle backgrounds -->
+    <color name="icon_blue_bg">#BBDEFB</color>
+    <color name="icon_red_bg">#FFCDD2</color>
+    <color name="icon_green_bg">#C8E6C9</color>
+    <color name="icon_orange_bg">#FFE0B2</color>
+    <color name="icon_purple_bg">#E1BEE7</color>
+    <color name="icon_teal_bg">#B2DFDB</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_blue">#1565C0</color>
+    <color name="text_orange">#E65100</color>
+    <color name="text_purple">#6A1B9A</color>
+    <color name="text_teal">#00695C</color>
+
+    <!-- Status -->
+    <color name="green">#00C853</color>
+    <color name="red">#DD2C00</color>
+    <color name="orange">#FF6D00</color>
+    <color name="yellow">#FFD600</color>
+
+    <!-- Toast -->
+    <color name="toast_success">#4CAF50</color>
+    <color name="toast_error">#F44336</color>
+    <color name="toast_info">#2196F3</color>
+    <color name="toast_warning">#FF9800</color>
+</resources>
